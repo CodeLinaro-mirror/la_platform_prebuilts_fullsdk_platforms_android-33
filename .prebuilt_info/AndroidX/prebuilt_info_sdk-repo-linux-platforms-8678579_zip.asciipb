@@ -1,0 +1,13 @@
+drops {
+  android_build_drop {
+    build_id: "8678579"
+    target: "sdk_phone_armv7-win_sdk"
+    source_file: "sdk-repo-linux-platforms-8678579.zip"
+  }
+  dest_file: "sdk-repo-linux-platforms-8678579.zip"
+  version: ""
+  version_group: "AndroidX"
+  git_project: "platform/prebuilts/fullsdk/platforms/android-33"
+  git_branch: "androidx-main"
+  transform: TRANSFORM_UNZIP
+}
